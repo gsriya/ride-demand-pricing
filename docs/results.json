@@ -1,0 +1,40 @@
+{
+  "forecast": {
+    "test_hours": 4032,
+    "baseline_wape": 0.26,
+    "model_wape": 0.179,
+    "baseline_mae": 7.04,
+    "model_mae": 4.84
+  },
+  "elasticity": {
+    "estimate": -0.606,
+    "ci95": [
+      -0.644,
+      -0.567
+    ],
+    "true_value": -0.6
+  },
+  "promo_experiment": {
+    "riders": 8000,
+    "booking_rate_control": 0.2946,
+    "booking_rate_promo": 0.3172,
+    "uplift_pp": 2.25,
+    "uplift_ci95_pp": [
+      0.24,
+      4.27
+    ],
+    "p_value": 0.0287,
+    "revenue_per_rider_control": 4.125,
+    "revenue_per_rider_promo": 3.489,
+    "revenue_p_value": 0.0
+  },
+  "top_driver_shortfalls": [
+    {
+      "zone": "Soho",
+      "hour": 23,
+      "drivers": 30.6,
+      "drivers_needed": 39.9,
+      "shortfall": 9.2
+    }
+  ]
+}
